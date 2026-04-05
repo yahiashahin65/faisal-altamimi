@@ -1,30 +1,88 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة فيصل التميمي للعقارات</title>
     <link rel="stylesheet" href="style.css">
-    <title>X and O play</title>
-  </head>
-  <body>
-    <div class="game" id="0">
-      <button class="ass"><span>X O</span> game</button>
+    <!-- إضافة أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
 
-      <button class="x" id="1"></button>
-      <button class="x" id="2"></button>
-      <button class="x" id="3"></button>
+    <!-- Header / Navbar -->
+    <header>
+        <nav>
+            <div class="logo">فيصل التميمي <span>للعقارات</span></div>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
 
-      <button class="x" id="4"></button>
-      <button class="x" id="5"></button>
-      <button class="x" id="6"></button>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>شركة فيصل التميمي للعقارات</h1>
+            <p>وساطة عقارية - تسويق عقاري - بيع - شراء - تأجير - إدارة أملاك</p>
+            <a href="#contact" class="btn">تواصل معنا الآن</a>
+        </div>
+    </section>
 
-      <button class="x" id="7"></button>
-      <button class="x" id="8"></button>
-      <button class="x" id="9"></button>
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">خدماتنا العقارية</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-handshake"></i>
+                <h3>وساطة عقارية</h3>
+                <p>نعمل كحلقة وصل احترافية بين البائع والمشتري لضمان أفضل الصفقات.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-bullhorn"></i>
+                <h3>تسويق عقاري</h3>
+                <p>نستخدم أحدث الأساليب التسويقية للوصول إلى العميل المستهدف بسرعة.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>إدارة أملاك</h3>
+                <p>ندير عقارك باحترافية، من المتابعة الدورية وحتى تحصيل الإيجارات.</p>
+            </div>
+        </div>
+    </section>
 
-      <button class="count" id="10"></button>
-      <button class="count count1" id="11"></button>
-      <button class="result">show result</button>
-    </div>
+    <!-- Contact Info Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>معلومات التواصل</h2>
+                <p><i class="fas fa-user"></i> الأستاذ: فيصل التميمي (المدير العام)</p>
+                <p><i class="fas fa-id-card"></i> رخصة فال: 1200043463</p>
+                <p><i class="fas fa-phone"></i> 0501011512</p>
+                <p><i class="fas fa-envelope"></i> FAISAL.ALTAMIMI1T@GMAIL.COM</p>
+                <p><i class="fas fa-map-marker-alt"></i> المدينة المنورة - حي بني حارثة - طريق الأمير محمد بن سلمان</p>
+                <div class="social-links">
+                    <a href="https://x.com/altamimi_estate" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>أرسل لنا استفسارك</h3>
+                <form id="estateForm">
+                    <input type="text" placeholder="الاسم الكريم" required>
+                    <input type="email" placeholder="البريد الإلكتروني">
+                    <textarea placeholder="كيف يمكننا مساعدتك؟" rows="5"></textarea>
+                    <button type="submit" class="btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2024 شركة فيصل التميمي للعقارات</p>
+    </footer>
+
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
